@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and note-app settings
+.vscode/
+.obsidian/workspace*
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Large files (books, scanned papers)
+*.zip
