@@ -1,3 +1,66 @@
+# GATE 2027 — Syllabus (General Aptitude + DA)
+
+**Organizing Institute:** IIT Madras
+
+---
+
+## Section 1: Verbal Aptitude
+
+- [ ] Basic English grammar
+  - Tenses
+  - Articles
+  - Adjectives
+  - Prepositions
+  - Conjunctions
+  - Verb-noun agreement
+  - Other parts of speech
+- [ ] Basic vocabulary: words, idioms, and phrases in context
+- [ ] Reading and comprehension
+- [ ] Narrative sequencing
+
+---
+
+## Section 2: Quantitative Aptitude
+
+- [ ] Data interpretation
+  - Data graphs (bar graphs, pie charts, and other graphs representing data)
+  - 2- and 3-dimensional plots
+  - Maps
+  - Tables
+- [ ] Numerical computation and estimation
+  - Ratios
+  - Percentages
+  - Powers
+  - Exponents and logarithms
+  - Permutations and combinations
+  - Series
+- [ ] Mensuration and geometry
+- [ ] Elementary statistics and probability
+
+---
+
+## Section 3: Analytical Aptitude
+
+- [ ] Logic: deduction and induction
+- [ ] Analogy
+- [ ] Numerical relations and reasoning
+
+---
+
+## Section 4: Spatial Aptitude
+
+- [ ] Transformation of shapes
+  - Translation
+  - Rotation
+  - Scaling
+  - Mirroring
+  - Assembling
+  - Grouping
+- [ ] Paper folding, cutting, and patterns in 2 and 3 dimensions
+
+---
+---
+
 # GATE 2027 — DA (Data Science and Artificial Intelligence)
 
 **Organizing Institute:** IIT Madras
