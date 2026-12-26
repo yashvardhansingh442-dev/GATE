@@ -6,7 +6,7 @@
 
 ## Section 1: Verbal Aptitude
 
-- [ ] Basic English grammar
+- [x] Basic English grammar
   - Tenses
   - Articles
   - Adjectives
@@ -34,16 +34,16 @@
   - Exponents and logarithms
   - Permutations and combinations
   - Series
-- [ ] Mensuration and geometry
-- [ ] Elementary statistics and probability
+- [x] Mensuration and geometry
+- [x] Elementary statistics and probability
 
 ---
 
 ## Section 3: Analytical Aptitude
 
-- [ ] Logic: deduction and induction
-- [ ] Analogy
-- [ ] Numerical relations and reasoning
+- [x] Logic: deduction and induction
+- [x] Analogy
+- [x] Numerical relations and reasoning
 
 ---
 
@@ -92,17 +92,17 @@
 
 ## Section 2: Linear Algebra
 
-- [ ] Vector space, subspaces
-- [ ] Linear dependence and independence of vectors
-- [ ] Matrices
+- [x] Vector space, subspaces
+- [x] Linear dependence and independence of vectors
+- [x] Matrices
   - Projection matrix, orthogonal matrix, idempotent matrix, partition matrix and their properties
-- [ ] Quadratic forms
-- [ ] Systems of linear equations and solutions
-- [ ] Gaussian elimination
+- [x] Quadratic forms
+- [x] Systems of linear equations and solutions
+- [x] Gaussian elimination
 - [ ] Eigenvalues and eigenvectors
-- [ ] Determinant
-- [ ] Rank, nullity
-- [ ] Projections
+- [x] Determinant
+- [x] Rank, nullity
+- [x] Projections
 - [ ] LU decomposition
 - [ ] Singular value decomposition
 
@@ -110,7 +110,7 @@
 
 ## Section 3: Calculus and Optimization
 
-- [ ] Functions of a single variable
+- [x] Functions of a single variable
 - [ ] Limit, continuity and differentiability
 - [ ] Taylor series
 - [ ] Maxima and minima
@@ -120,7 +120,7 @@
 
 ## Section 4: Programming, Data Structures and Algorithms
 
-- [ ] Programming in Python
+- [x] Programming in Python
 - [ ] Basic data structures: stacks, queues, linked lists, trees, hash tables
 - [ ] Search algorithms: linear search, binary search
 - [ ] Basic sorting algorithms: selection sort, bubble sort, insertion sort
