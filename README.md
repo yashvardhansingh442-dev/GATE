@@ -15,50 +15,34 @@ This repo keeps that preparation honest: what I have covered, what I keep gettin
 ```
 GATE/
 ├── GATE-DA/
-│   ├── syllabus-tracker.md
+│   ├── Syllabus/            official PDFs and Syllabus_tracker.md
+│   ├── notes/               General-Aptitude/, Linear-Algebra/
+│   ├── GATE_DA_2027_47_Day_Tracker.html
+│   ├── GateDATracker.html
+│   ├── GateDATracker.jsx
 │   ├── mock-log.md
-│   ├── pyq-log.md
-│   ├── formula-sheet.md
-│   ├── notes/
-│   │   ├── linear-algebra.md
-│   │   ├── calculus-and-optimization.md
-│   │   ├── probability-and-statistics.md
-│   │   ├── programming-and-dsa.md
-│   │   ├── dbms-and-warehousing.md
-│   │   ├── machine-learning.md
-│   │   └── ai.md
-│   └── mistake-log.md
+│   └── pyq-log.md
 ├── GATE-ME/
-│   ├── syllabus-tracker.md
+│   ├── Syllabus/            official PDFs and Syllabus_tracker.md
+│   ├── GateMETracker.jsx
 │   ├── mock-log.md
-│   ├── pyq-log.md
-│   ├── formula-sheet.md
-│   ├── notes/
-│   │   ├── linear-algebra.md
-│   │   ├── calculus.md
-│   │   ├── differential-equations.md
-│   │   ├── complex-variables.md
-│   │   ├── probability-and-statistics.md
-│   │   ├── numerical-methods.md
-│   │   └── ...
-│   └── mistake-log.md
+│   └── pyq-log.md
+├── pyproject.toml           reference book list
 ├── README.md
-├── .gitignore
-└── LICENSE.md
+└── LICENSE
 ```
 
-Each paper has its own folder with the same five parts, so the two tracks stay separate.
+Reference books stay in local `books/` folders, which Git ignores.
 
 ## What each file is for
 
 | File | Purpose |
 |---|---|
-| `syllabus-tracker.md` | Every topic in the official syllabus, with its status |
+| `Syllabus/Syllabus_tracker.md` | Every topic in the official syllabus, with its status |
+| `GATE_DA_2027_47_Day_Tracker.html` | Day-by-day GATE DA syllabus plan |
 | `mock-log.md` | Score and weak areas for each mock test |
 | `pyq-log.md` | PYQ practice by subject and year |
-| `formula-sheet.md` | Quick-revision formulas and key points |
-| `notes/` | One note file per subject |
-| `mistake-log.md` | Every wrong answer and why it happened |
+| `notes/` | Topic notes |
 
 ## Log formats
 
@@ -72,21 +56,16 @@ Each paper has its own folder with the same five parts, so the two tracks stay s
 | Subject | Topic | Year | Attempted | Correct | Notes |
 |---|---|---|---|---|---|
 
-**mistake-log.md**
-
-| Date | Question source | Topic | What I did wrong | Correct approach |
-|---|---|---|---|---|
-
 ## How I use this repo
 
-1. Pick a topic from the paper's `syllabus-tracker.md` and update its status as I go.
+1. Pick a topic from the paper's `Syllabus_tracker.md` and update its status as I go.
 2. Study, then solve PYQs on that topic and record them in `pyq-log.md`.
-3. Add every wrong answer to `mistake-log.md` with the reason.
+3. Note why each wrong answer happened in the `Notes` column.
 4. Take a full mock on a fixed day each week and log it in `mock-log.md`.
-5. Review the mistake log and weak areas before the next mock.
+5. Review PYQ notes and weak areas before the next mock.
 
 ## Rules
 
 - Keep it small. If an update takes more than 5 minutes, it is too heavy.
 - Practice and mocks matter more than neat notes.
-- Revise from the mistake log, not from scratch.
+- Revise from your mistakes, not from scratch.
