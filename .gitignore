@@ -13,3 +13,5 @@ Thumbs.db
 
 # Large files (books, scanned papers)
 *.zip
+
+books/
