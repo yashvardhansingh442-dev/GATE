@@ -1,0 +1,42 @@
+[project]
+name = "gate-prep"
+version = "0.1.0"
+description = "GATE DA and ME preparation tracker"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.uv]
+package = false
+
+# Reference books are listed here, not committed. Keep local copies in GATE-DA/books/.
+[[tool.gate.books]]
+title = "A First Course in Probability"
+authors = ["Sheldon Ross"]
+subject = "Probability and Statistics"
+
+[[tool.gate.books]]
+title = "Linear Algebra and Its Applications"
+authors = ["Gilbert Strang"]
+subject = "Linear Algebra"
+
+[[tool.gate.books]]
+title = "Thomas' Calculus, 14th Edition"
+authors = ["Joel R. Hass", "Christopher Heil", "Maurice D. Weir"]
+subject = "Calculus and Optimization"
+
+[[tool.gate.books]]
+title = "An Introduction to Statistical Learning"
+authors = ["Gareth James", "Daniela Witten", "Trevor Hastie", "Robert Tibshirani"]
+subject = "Machine Learning"
+url = "https://www.statlearning.com"
+
+[[tool.gate.books]]
+title = "Hands-On Machine Learning with Scikit-Learn and TensorFlow"
+authors = ["Aurélien Géron"]
+subject = "Machine Learning"
+
+[[tool.gate.books]]
+title = "Artificial Intelligence: A Modern Approach (2010)"
+authors = ["Stuart Russell", "Peter Norvig"]
+subject = "AI"
