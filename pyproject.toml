@@ -9,7 +9,7 @@ dependencies = []
 [tool.uv]
 package = false
 
-# Reference books are listed here, not committed. Keep local copies in GATE-DA/books/.
+# Reference books are listed here, not committed. Keep local copies in GATE-DA/books/ and GATE-ME/books/.
 [[tool.gate.books]]
 title = "A First Course in Probability"
 authors = ["Sheldon Ross"]
@@ -40,3 +40,29 @@ subject = "Machine Learning"
 title = "Artificial Intelligence: A Modern Approach (2010)"
 authors = ["Stuart Russell", "Peter Norvig"]
 subject = "AI"
+
+[[tool.gate.books]]
+title = "Applied Thermodynamics"
+paper = "ME"
+
+[[tool.gate.books]]
+title = "Machine Design"
+authors = ["Bhandari"]
+paper = "ME"
+
+[[tool.gate.books]]
+title = "Programming for Problem Solving"
+paper = "ME"
+
+[[tool.gate.books]]
+title = "Strength of Materials (Quantum series)"
+paper = "ME"
+
+[[tool.gate.books]]
+title = "Heat and Mass Transfer"
+paper = "ME"
+
+[[tool.gate.books]]
+title = "Khurmi (full title to be added)"
+authors = ["Khurmi"]
+paper = "ME"
